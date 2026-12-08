@@ -149,10 +149,10 @@ footer a{color:rgba(192,132,252,.6);text-decoration:underline;text-underline-off
   <img id="lb-img" src="" alt="">
 </div>
 <footer style="text-align:center;padding:20px 16px;color:#8b7fa8;font-size:0.8rem">
-  &copy; 2026 EZ vSeeBox. All Rights Reserved. &nbsp;&middot;&nbsp; <a href="/legal" style="color:#c084fc;text-decoration:none">Privacy &amp; Terms</a>
+  &copy; 2026 EZ vSeeBox. All Rights Reserved.
 </footer>
 <script>
-window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>10);});
+window.addEventListener('scroll',()=>{var n=document.getElementById('nav');if(n)n.classList.toggle('scrolled',window.scrollY>10);});
 function lb(card){
   const src=card.querySelector('img').src;
   document.getElementById('lb-img').src=src;
